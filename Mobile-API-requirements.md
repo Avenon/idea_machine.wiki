@@ -35,4 +35,4 @@ Additional info:
 - `GET /api/tags/` Get list of tags for current user, params:
   - limit
   - after
-- `DELETE /api/ideas/:tag` Delete an idea
+- `DELETE /api/tags/:tag` Delete an idea
